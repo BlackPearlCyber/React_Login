@@ -1,0 +1,54 @@
+<svg width="560" height="470" viewBox="0 0 560 470" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DA86F4"/>
+      <stop offset="1" stop-color="#AA5BDA"/>
+    </linearGradient>
+    <linearGradient id="phoneOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3247B1"/>
+      <stop offset="1" stop-color="#27348E"/>
+    </linearGradient>
+    <linearGradient id="phoneInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67D9F7"/>
+      <stop offset="0.55" stop-color="#4C95DF"/>
+      <stop offset="1" stop-color="#2A63B8"/>
+    </linearGradient>
+    <radialGradient id="badge" cx="0.32" cy="0.28" r="0.9">
+      <stop offset="0" stop-color="#FFE98D"/>
+      <stop offset="1" stop-color="#FFC33B"/>
+    </radialGradient>
+  </defs>
+
+  <path d="M149 352C110 292 119 235 174 194C216 164 262 167 289 205C233 219 190 274 206 350H149Z" fill="url(#leaf)"/>
+  <path d="M354 349C381 294 412 273 453 278C424 215 354 177 300 228C320 259 337 294 354 349Z" fill="url(#leaf)"/>
+
+  <rect x="176" y="90" width="235" height="332" rx="32" fill="url(#phoneOuter)"/>
+  <rect x="193" y="112" width="200" height="292" rx="22" fill="url(#phoneInner)"/>
+  <rect x="264" y="102" width="58" height="8" rx="4" fill="#3F58C8"/>
+
+  <circle cx="293" cy="182" r="36" fill="#3E70CF"/>
+  <circle cx="293" cy="172" r="12" fill="#F3F5FA"/>
+  <path d="M272 199C275 186 283 181 293 181C303 181 311 186 314 199" fill="#F3F5FA"/>
+
+  <rect x="236" y="240" width="114" height="18" rx="8" fill="#DDEEFF"/>
+  <rect x="224" y="275" width="138" height="15" rx="7" fill="#DDEEFF"/>
+  <rect x="224" y="304" width="138" height="15" rx="7" fill="#DDEEFF"/>
+  <rect x="224" y="333" width="138" height="15" rx="7" fill="#DDEEFF"/>
+
+  <circle cx="433" cy="169" r="30" fill="url(#badge)"/>
+  <path d="M425 168V164C425 160 428 157 433 157C437 157 440 160 440 164V168" stroke="white" stroke-width="3" fill="none"/>
+  <rect x="423" y="168" width="20" height="15" rx="3" fill="white"/>
+
+  <circle cx="168" cy="373" r="34" fill="url(#badge)"/>
+  <circle cx="168" cy="373" r="17" fill="none" stroke="#E19418" stroke-width="6" stroke-dasharray="5 4"/>
+  <circle cx="168" cy="373" r="6" fill="#E19418"/>
+
+  <circle cx="315" cy="257" r="14" fill="#F7B78A"/>
+  <path d="M301 250C308 235 325 231 337 243C344 252 344 267 336 274C335 262 322 252 309 255" fill="#211F67"/>
+
+  <path d="M304 272C320 266 337 272 347 293L359 327L329 333L321 309L316 367H287L290 309L279 329L255 318L273 283C279 273 292 268 304 272Z" fill="#F4C845"/>
+  <path d="M304 294L340 287L347 338L329 429H298L304 352" fill="#CC2C73"/>
+  <path d="M331 338L355 334L374 424H346" fill="#1D3F9B"/>
+  <path d="M298 424H321L319 434H292" fill="#892652"/>
+  <path d="M346 424H369L368 434H342" fill="#1A2F81"/>
+</svg>
